@@ -1,4 +1,4 @@
-FROM chatwoot/chatwoot:latest-ce@sha256:1723a8385ff9495ae71d80a913d142d062db6798c996547be3ff0be602de34b0
+FROM chatwoot/chatwoot:latest-ce@sha256:cb610f6fe15459c5e2aca3ce62b526247223a4e5a691352b4954f37131a1bd5e
 
 RUN apk add --no-cache multirun
 
